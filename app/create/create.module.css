@@ -1,0 +1,23 @@
+.input {
+    padding: 0.2rem;
+    /* border: dashed 5px yellow; */
+    border-top-left-radius: 0.25rem;
+    border-bottom-left-radius: 0.25rem;
+}
+
+.button {
+    /* padding: 0.2rem; */
+    height: 25.38px;
+    padding: 0 1rem;
+    cursor: pointer;
+    position: relative;
+    left: -2px;
+}
+
+.form {
+    padding-top: 1rem;
+}
+
+.title {
+    text-align: center;
+}
